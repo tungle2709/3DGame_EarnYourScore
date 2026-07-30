@@ -25,7 +25,7 @@ public class HomeManager : MonoBehaviour
     // Function linked to the Play Button
     public void PlayGame()
     {
-        SceneManager.LoadScene("Game scene");
+        SceneManager.LoadScene("Bot scene");
     }
 
     // Function linked to the Settings Button
